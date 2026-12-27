@@ -23,7 +23,7 @@ public partial class CodePage : ContentPage
     public View Header { get => (View)GetValue(HeaderProperty); set => SetValue(HeaderProperty, value); }
     public static readonly BindableProperty HeaderProperty = BindableProperty.Create(nameof(Header), typeof(View), typeof(CodePage), propertyChanged: OnHeaderPropertyChanged);
 
-    public View SubHeader { get => (StackBase)GetValue(SubHeaderProperty); set => SetValue(SubHeaderProperty, value); }
+    public View SubHeader { get => (View)GetValue(SubHeaderProperty); set => SetValue(SubHeaderProperty, value); }
     public static readonly BindableProperty SubHeaderProperty = BindableProperty.Create(nameof(SubHeader), typeof(View), typeof(CodePage), propertyChanged: OnSubHeaderPropertyChanged);
 
     public BaseCodeViewer CodeViewer { get => (BaseCodeViewer)GetValue(CodeViewerProperty); set => SetValue(CodeViewerProperty, value); }
