@@ -30,17 +30,17 @@ This library provides developers with an easy way to add a customizable PIN Code
 
 ### **Compatibility**
 
-| Platform | Version | Availability |
+| Platform | .NET 10 | .NET 11 |
 | --- | --- | --- |
-| iOS | 14.0 and higher | ✅ |
-| Android | 5.0 and higher | ✅ |
-| Windows | 10.0.17763.0 and higher | ✅|
-| macOS | 10.15 and higher | ✅ |
+| iOS | 12.2 and higher | 15.0 and higher |
+| Android | 5.0 (API 21) and higher | 7.0 (API 24) and higher |
+| Windows | 10.0.17763.0 and higher | 10.0.17763.0 and higher |
+| macOS | 12 and higher | 14 and higher |
 
 ### **Features**
 
 - **Keyboards:** customize buttons by defining their appearance, including shape, color, size, and other properties.
-- **Code viewer:** fully customizable, allowing developers to define a [Shape](https://learn.microsoft.com/en-us/dotnet/maui/user-interface/controls/shapes/?view=net-maui-8.0) (e.g., ellipse, rectangle) and other properties for a tailored viewing experience.
+- **Code viewer:** fully customizable, allowing developers to define a [Shape](https://learn.microsoft.com/en-us/dotnet/maui/user-interface/controls/shapes/) (e.g., ellipse, rectangle) and other properties for a tailored viewing experience.
 - **Headers:** complete flexibility, allowing developers incorporate images, labels, and various other elements to suit their needs.
 - **Customize the length of your code:** adjust the amount of digits (default is 4).
 - **Accessibility:** built-in screen reader announcements and per-key labels, with fully customizable phrases.
@@ -121,7 +121,7 @@ This package provides several ways to customize the appearance of the PIN Code P
 
 ### Header (Above the PinCode Viewer)
 
-You can customize the header on your page by passing it as a **StackLayout** (e.g., VerticalStackLayout, HorizontalStackLayout), giving you the flexibility to tailor its appearance and functionality to your needs. This allows you to include images, labels, commands, and other UI elements, providing complete control over the header's content and layout. To set up your header, use the Header property within CodePage.
+You can customize the header on your page by passing any **View** (e.g., Label, Grid, VerticalStackLayout), giving you the flexibility to tailor its appearance and functionality to your needs. This allows you to include images, labels, commands, and other UI elements, providing complete control over the header's content and layout. To set up your header, use the Header property within CodePage.
 
 ```xaml
 <pinCodeAuthorization:CodePage
@@ -148,7 +148,7 @@ You can customize the header on your page by passing it as a **StackLayout** (e.
 
 ### SubHeader (Below the PinCode Viewer)
 
-You have the option to add a subheader to display more information beneath the code viewer component. Utilize the StackLayout (such as VerticalStackLayout or HorizontalStackLayout) to customize the subheader's look and functionality according to your requirements. This feature allows you to incorporate images, labels, commands, and various UI elements, providing comprehensive control over the subheader's content and structure. To add a subheader, simply assign your customized layout to the SubHeader property within CodePage.
+You have the option to add a subheader to display more information beneath the code viewer component. Use any View (such as Label, Grid or VerticalStackLayout) to customize the subheader's look and functionality according to your requirements. This feature allows you to incorporate images, labels, commands, and various UI elements, providing comprehensive control over the subheader's content and structure. To add a subheader, simply assign your customized view to the SubHeader property within CodePage.
 
 ```xaml
 <pinCodeAuthorization:CodePage
@@ -227,8 +227,8 @@ No matter which viewer type you choose (HideCodeViewer, ShowCodeViewer, or Maske
 | CodeLength | ushort | Defines the number of digits in the code. Default is 4. |
 | Spacing | ushort | Sets the spacing between each character indicator. |
 | ShapeViewer | Shape | Defines the shape used to represent each character slot. Accepts any shape such as Ellipse, Rectangle, etc. |
-| CodeColor | Color | Fill color used when a code digit is entered. If empty, the default shape fill color is used. |
-| CodeStrokeColor | Color | Stroke color used when a code digit is entered. If empty, the default shape stroke color is used. |
+| CodeColor | Color | Fill color used when a code digit is entered. Default is Red. |
+| CodeStrokeColor | Color | Stroke color used when a code digit is entered. Default is Yellow. |
 
 ##### Showing or Briefly Revealing the Code
 

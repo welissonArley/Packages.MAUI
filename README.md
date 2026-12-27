@@ -59,11 +59,11 @@ You can install the NuGet Package into your .NET MAUI project or download the so
 
 ##### **Requirements**
 
-* Windows 10/11 version 1809 or higher **or** macOS 11 or higher, using Mac Catalyst.
+* Windows 10/11 version 1809 or higher **or** macOS 14 or higher, using Mac Catalyst.
 
-* Visual Studio 2022+.
+* Visual Studio 2026 (Windows) or Visual Studio Code with the .NET MAUI extension (macOS), and the .NET 11 SDK.
 
-* Either install Visual Studio, or modify your installation, and install the .NET Multi-platform App UI development workload.
+* On Windows, either install Visual Studio, or modify your installation, and install the .NET Multi-platform App UI development workload.
 
 ##### **Installation**
 
